@@ -1,0 +1,7 @@
+Git Version Control Lab Notes
+
+1. Initialized repository using: git init
+2. Added files using: git add .
+3. Committed using: git commit -m "Initial commit"
+4. Connected to GitHub using: git remote add origin <repo_url>
+5. Pushed using: git push -u origin main
